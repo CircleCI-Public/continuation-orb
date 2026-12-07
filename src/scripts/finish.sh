@@ -12,7 +12,7 @@ fi
 
 JSON_BODY=$( jq -n \
   --arg continuation "$CIRCLE_CONTINUATION_KEY" \
-  '{"continuation-key": $continuation, "configuration": "{version: 2, jobs: {}, workflows: {version: 2}}", parameters: {}}'
+  '{"continuation-key": $continuation, "configuration": "{version: 2.1, jobs: {}, workflows: {}}", parameters: {}}'
 )
 echo "$JSON_BODY"
 
